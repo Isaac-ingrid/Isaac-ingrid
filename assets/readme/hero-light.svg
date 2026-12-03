@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm otto (@Isaac-ingrid)</title>
+  <desc id="desc">Instrument-panel style GitHub profile banner for otto (@Isaac-ingrid): herding coding agents across machines, verifying diffs and state machines with receipts over vibes, and running an A-share T+0 trading workbench.</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCFBF8"/>
+      <stop offset="1" stop-color="#F3F0E8"/>
+    </linearGradient>
+    <radialGradient id="amber-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F59E0B" stop-opacity=".14"/>
+      <stop offset=".6" stop-color="#F59E0B" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#1F2937" fill-opacity=".08"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect width="1200" height="360" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g id="canvas-backdrop" clip-path="url(#frame-clip)">
+    <rect width="1200" height="360" fill="url(#bg-light)"/>
+    <rect width="1200" height="360" fill="url(#dot-grid)"/>
+    <ellipse cx="960" cy="70" rx="340" ry="200" fill="url(#amber-glow)"/>
+  </g>
+
+  <g id="hero-identity" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', PingFang SC, Microsoft YaHei, sans-serif">
+    <g id="status-pill">
+      <rect x="48" y="36" width="420" height="40" rx="20" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="1.2"/>
+      <circle cx="72" cy="56" r="5" fill="#15803D"/>
+      <text x="88" y="62" fill="#374151" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing=".4">STEWARD ONLINE // @ISAAC-INGRID</text>
+    </g>
+
+    <text x="48" y="148" fill="#111827" font-size="56" font-weight="800" letter-spacing="-1.4">Hi, I'm otto.</text>
+    <text x="48" y="202" fill="#374151" font-size="22" font-weight="500">I herd coding agents across machines—</text>
+    <text x="48" y="236" fill="#374151" font-size="22" font-weight="500">and build guardrails so they behave.</text>
+
+    <line x1="48" y1="276" x2="628" y2="276" stroke="#DDD7CB" stroke-width="1.2"/>
+
+    <g id="footer-meta" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="600" fill="#4B5563">
+      <text x="48" y="314">isaac2ingrid@gmail.com</text>
+      <circle cx="272" cy="308" r="3" fill="#D97706"/>
+      <text x="288" y="314">UTC+8</text>
+      <circle cx="352" cy="308" r="3" fill="#D97706"/>
+      <text x="368" y="314">BUILD &amp; DO T</text>
+    </g>
+  </g>
+
+  <g id="dispatch-panel">
+    <rect x="684" y="36" width="468" height="288" rx="16" fill="#FFFFFF" stroke="#DCD6CA" stroke-width="1.4"/>
+    <line x1="684" y1="86" x2="1152" y2="86" stroke="#EAE5DB" stroke-width="1.2"/>
+
+    <circle cx="712" cy="61" r="5" fill="#D97706"/>
+    <circle cx="730" cy="61" r="5" fill="#15803D"/>
+    <circle cx="748" cy="61" r="5" fill="#B91C1C"/>
+    <text x="770" y="67" fill="#4B5563" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" letter-spacing=".8">DAILY RUNTIME // DISPATCH</text>
+
+    <g id="row-agents">
+      <rect x="704" y="102" width="428" height="60" rx="11" fill="#FAF8F3" stroke="#EAE4D9" stroke-width="1"/>
+      <text x="722" y="127" fill="#92400E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">AGENTS</text>
+      <text x="722" y="150" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">otto steward</text>
+      <rect x="896" y="114" width="222" height="36" rx="9" fill="#E8F5EC" stroke="#B7DFC4" stroke-width="1"/>
+      <circle cx="914" cy="132" r="4.5" fill="#15803D"/>
+      <text x="928" y="138" fill="#14532D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">ON A SHORT LEASH</text>
+    </g>
+
+    <g id="row-verify">
+      <rect x="704" y="174" width="428" height="60" rx="11" fill="#FAF8F3" stroke="#EAE4D9" stroke-width="1"/>
+      <text x="722" y="199" fill="#92400E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">VERIFY</text>
+      <text x="722" y="222" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">review + TLA+</text>
+      <rect x="896" y="186" width="222" height="36" rx="9" fill="#FEF4E4" stroke="#F0D09A" stroke-width="1"/>
+      <circle cx="914" cy="204" r="4.5" fill="#B45309"/>
+      <text x="928" y="210" fill="#78350F" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">RECEIPTS &gt; VIBES</text>
+    </g>
+
+    <g id="row-tstock">
+      <rect x="704" y="246" width="428" height="60" rx="11" fill="#FAF8F3" stroke="#EAE4D9" stroke-width="1"/>
+      <text x="722" y="271" fill="#991B1B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700">09:30–15:00</text>
+      <text x="722" y="294" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="500">tstock workbench</text>
+      <rect x="896" y="258" width="222" height="36" rx="9" fill="#FDECEC" stroke="#F2BFC2" stroke-width="1"/>
+      <circle cx="914" cy="276" r="4.5" fill="#B91C1C"/>
+      <text x="928" y="282" fill="#7F1D1D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">DOING T (CALMLY)</text>
+    </g>
+  </g>
+
+  <rect x=".75" y=".75" width="1198.5" height="358.5" rx="19.25" fill="none" stroke="#DCD6CA" stroke-width="1.5"/>
+</svg>
