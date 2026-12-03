@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="104" viewBox="0 0 520 104" role="img" aria-labelledby="title desc">
+  <title id="title">otto (@Isaac-ingrid)</title>
+  <desc id="desc">A minimalist monochrome maker card for otto (@Isaac-ingrid), building AI agents, skills, and tools.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161B22"/>
+      <stop offset=".58" stop-color="#11161D"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5878A8" stop-opacity=".32"/>
+      <stop offset=".55" stop-color="#2C3E58" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#E6EDF3"/>
+      <stop offset=".7" stop-color="#6E8098"/>
+      <stop offset="1" stop-color="#30363D" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="520" height="104" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="520" height="104" fill="url(#surface)"/>
+    <rect width="520" height="104" fill="url(#grid)"/>
+    <ellipse cx="449" cy="52" rx="108" ry="92" fill="url(#glow)"/>
+
+    <g transform="translate(31 19)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+      <text x="0" y="12" fill="#8B949E" font-size="9" font-weight="750" letter-spacing="2.2">OTTO / AI AGENTS &amp; SKILLS</text>
+      <text x="0" y="48" fill="#F0F6FC" font-size="27" font-weight="800" letter-spacing="-.7">@Isaac-ingrid</text>
+      <path d="M0 61H316" stroke="url(#rule)" stroke-width="1"/>
+      <text x="0" y="75" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="7.5" font-weight="650" letter-spacing="1.1">ISAAC2INGRID@GMAIL.COM</text>
+    </g>
+
+    <g transform="translate(411)">
+      <circle cx="53.5" cy="52" r="23" fill="none" stroke="#F0F6FC" stroke-width="6.5"/>
+      <circle cx="53.5" cy="52" r="12" fill="none" stroke="#6E8098" stroke-width="1.2" stroke-dasharray="2.5 3" opacity=".85"/>
+      <circle cx="53.5" cy="52" r="4.2" fill="#F0F6FC"/>
+      <circle cx="62" cy="43.5" r="2.3" fill="#F0F6FC"/>
+      <path d="M7 14h10M7 14v10M100 90H90M100 90V80" fill="none" stroke="#6E8098" stroke-width="1" opacity=".65"/>
+    </g>
+  </g>
+
+  <rect x=".5" y=".5" width="519" height="103" rx="13.5" fill="none" stroke="#30363D"/>
+</svg>
